@@ -6,7 +6,7 @@ Ticks Cloudflare Turnstile for you. Managed checkboxes, invisible widgets, and f
 
 ## Install
 
-[Click here to install in Tampermonkey / Violentmonkey / ScriptCat](https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/turnstile-auto-bypass/turnstile-auto-bypass.user.js)
+[Click here to install in Tampermonkey / Violentmonkey / ScriptCat](https://raw.githubusercontent.com/chirag127/turnstile-auto-bypass-userscript/main/turnstile-auto-bypass.user.js)
 
 Auto-updates on every push via `@updateURL`.
 
