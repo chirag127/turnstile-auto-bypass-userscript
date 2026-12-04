@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Cloudflare Turnstile Auto-Bypass
-// @namespace    https://github.com/chirag127/turnstile-auto-bypass-userscript
+// @namespace    https://github.com/chirag127/userscripts
 // @version      1.1.0
 // @description  Solves Cloudflare Turnstile without you: clicks the managed checkbox inside the challenge frame with fake-trusted pointer events, taps the Turnstile API for invisible widgets, fires input/change so SPAs see the token, and reloads stuck "Just a moment" interstitials. ScriptCat switches in the popup, on by default.
 // @author       chirag127
