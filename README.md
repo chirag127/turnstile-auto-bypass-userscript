@@ -1,3 +1,5 @@
+> **Archived.** Merged into [captcha-auto-bypass-userscript](https://github.com/chirag127/captcha-auto-bypass-userscript). [Install the replacement](https://raw.githubusercontent.com/chirag127/captcha-auto-bypass-userscript/main/captcha-auto-bypass.user.js).
+
 > Maintained in [chirag127/turnstile-auto-bypass-userscript](https://github.com/chirag127/turnstile-auto-bypass-userscript). [Install](https://raw.githubusercontent.com/chirag127/turnstile-auto-bypass-userscript/main/turnstile-auto-bypass.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
 
 # turnstile-auto-bypass
